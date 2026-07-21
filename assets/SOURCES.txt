@@ -1,0 +1,38 @@
+Visual assets
+- Kenney "Top-down Tanks Remastered" (CC0): https://kenney.nl/assets/top-down-tanks-remastered
+- OpenGameArt "Enemies and characters (Pixel Art)" - used `Cute Tank (Heavy Tank)` frame for the armored enemy: https://opengameart.org/content/enemies-and-characters-pixel-art
+- OpenGameArt "Animated Ocean Water Tile": https://opengameart.org/content/animated-ocean-water-tile
+
+Music
+- "8-Bit Battle Loop" from OpenGameArt: https://opengameart.org/content/8-bit-battle-loop
+- "Nintendo Style - Battle Music Loop 01" from OpenGameArt: https://opengameart.org/content/nintendo-style-battle-music-loop-01
+- "Nintendo Style - Battle Music Loop 02" from OpenGameArt: https://opengameart.org/content/nintendo-style-battle-music-loop-02
+
+Local files used in this build
+- tank_sand.png
+- tank_blue.png
+- tank_red.png
+- bulletSand1_outline.png
+- bulletBlue1_outline.png
+- bulletRed1_outline.png
+- crateWood.png
+- crateMetal.png
+- tileGrass1.png
+- sandbagBrown.png
+- tankBody_sand_outline.png
+- tankSand_barrel2_outline.png
+- tankBody_blue_outline.png
+- tankBlue_barrel2_outline.png
+- tankBody_red_outline.png
+- tankRed_barrel2_outline.png
+- tank_red.png
+- heavy_enemy.png
+- water_sheet.png
+- explosion1.png
+- explosion2.png
+- explosion3.png
+- explosion4.png
+- explosion5.png
+- 8BitBattleLoop.ogg
+- battle_music_01-loop.ogg
+- battleloop2.mp3
